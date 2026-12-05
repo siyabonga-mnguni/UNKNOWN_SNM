@@ -249,13 +249,28 @@ body.philosophy-body {
     transform: rotate(-10deg);
 }
 
-@media screen and (max-width: 900px) {
+@media (max-width: 768px) {
     .navbar {
-        padding: 0 24px;
+        height: auto;
+        padding: 14px 20px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .brand-text {
+        font-size: 11px;
+        letter-spacing: 3.5px;
     }
 
     .nav-menu {
-        gap: 18px;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu a {
+        font-size: 10px;
+        letter-spacing: 2px;
     }
 
     .philosophy-split {
@@ -264,30 +279,37 @@ body.philosophy-body {
     }
 
     .philosophy-left {
-        width: 100%;
-        padding: 56px 28px;
+        padding: 40px 24px;
     }
 
     .philosophy-heading {
-        font-size: 26px;
-    }
-
-    .philosophy-statement {
-        font-size: 20px;
+        font-size: 24px;
+        letter-spacing: 3.5px;
     }
 
     .philosophy-right {
         width: 100%;
-        min-height: 380px;
+        min-height: 280px;
     }
 
     .drives-section {
-        padding: 56px 24px 72px 24px;
+        padding: 52px 20px 64px;
+    }
+
+    .drives-heading {
+        font-size: 20px;
+        letter-spacing: 4.5px;
+        margin-bottom: 32px;
     }
 
     .drives-row {
         flex-direction: column;
-        align-items: center;
-        gap: 48px;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .drive-card {
+        min-height: auto;
+        padding: 32px 22px;
     }
 }

@@ -196,3 +196,75 @@ body.story-body {
     color: #cfcfcf;
     text-align: left;
 }
+
+@media (max-width: 768px) {
+    body.story-body {
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 14px 20px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .brand-text {
+        font-size: 11px;
+        letter-spacing: 3.5px;
+    }
+
+    .nav-menu {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu a {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .story-main {
+        height: auto;
+    }
+
+    .story-hero {
+        padding: 44px 24px;
+        min-height: 70vh;
+    }
+
+    .story-heading {
+        font-size: 24px;
+        letter-spacing: 4px;
+    }
+
+    .story-paragraph {
+        font-size: 12px;
+        letter-spacing: 2px;
+        line-height: 1.8;
+    }
+
+    .story-closing-banner {
+        height: auto;
+        padding: 28px 20px;
+    }
+
+    .closing-banner-inner {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .closing-banner-divider {
+        width: 36px;
+        height: 1px;
+    }
+
+    .closing-banner-text {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+}

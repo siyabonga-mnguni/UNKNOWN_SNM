@@ -263,6 +263,7 @@ body.contact-body {
     line-height: 1.8;
     color: #9e9e9e;
 }
+
 @media (max-width: 768px) {
     body.contact-body {
         height: auto;
