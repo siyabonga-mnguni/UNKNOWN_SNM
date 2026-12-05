@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Montserrat:wght@300;400;500;600&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #090909;
+    color: #ffffff;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+ a {
+    color: inherit;
+    text-decoration: none;
+   }
+
+ .home-hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #090909;
+    background-image: 
+    linear-gradient(
+        to right,
+        rgba(9,9,9,0.05) 0%,
+        rgba(9,9,9,0.25) 45%,
+        rgba(9,9,9,0.92) 63%,
+        #090909 100%
+    ),
+    url('../Home.jpg');
+    background-size: cover;
+    background-position: left top;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 64px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo-img {
+    width: 33px;
+    height: 33px;
+    object-fit: contain;
+    display: block;
+}
+
+.divider-line {
+    width: 1px;
+    height: 22px;
+    background-color: #ffffff;
+}
+
+.brand-text {
+    font-size: 12px !important;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 44px;
+}
+
+.nav-menu a {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #ffffff;
+    padding-bottom: 6px;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+
+.hero-main {
+    display: flex;
+    justify-content: flex-end;
+    margin: auto 0;
+    padding: 0 90px;
+}
+
+.hero-copy {
+    width: 45%;
+    min-width: 340px;
+}
+
+.main-title {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 50px;
+    font-weight: 400;
+    letter-spacing: 12px;
+    margin-bottom: 14px;
+}
+
+.hero-slogan {
+    font-size: 18px;
+    letter-spacing: 16px;
+    margin-bottom: 24px;
+}
+
+.highlight-red {
+    color: #b81d1d;
+    font-weight: 500;
+}
+
+.small-rule {
+    width: 46px;
+    height: 1px;
+    background-color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.hero-sub {
+   font-size: 15px;
+   letter-spacing: 4px;
+   line-height: 2;
+   color: #ffffff;
+   margin-bottom: 32px;
+}
+
+.cta-box {
+    display: inline-block;
+    padding: 14px 28px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #ffffff;
+    background-color: rgba(9,9,9,0.45);
+}
+
+.cta-box:hover {
+    background-color: #ffffff;
+    color: #090909;
+}
+
+.scroll-prompt {
+    align-self: center;
+    margin-bottom: 26px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #ffffff;
+}
+
+@media screen and (max-width: 900px) {
+    .home-hero {
+        background-position: 28% top;
+        background-image:
+            linear-gradient(
+                to bottom,
+                rgba(9, 9, 9, 0.25) 0%,
+                rgba(9, 9, 9, 0.88) 52%,
+                #090909 100%
+            ),
+            url('../Home.jpg'); /* <-- Match the same 2-models background filename here too */
+    }
+
+    .navbar {
+        padding: 20px 24px;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-main {
+        padding: 150px 24px 50px;
+        justify-content: flex-start;
+    }
+
+    .hero-copy {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main-title {
+        font-size: 32px;
+        letter-spacing: 7px;
+    }
+
+    .scroll-prompt {
+        display: none;
+    }
+}
